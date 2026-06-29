@@ -12,6 +12,7 @@ COACHTECH 教材 Tutorial 5-1「HTMLの基礎 ハンズオン演習」で作成�
 - HTMLの階層ごとに打ち込む内容
 - divの活用方法
 - GitHubへのPushの方法
+- .htmlの変更をGitHubに反映させる方法(git add/git remote add origin/git branch/git push)
 
 ## 動作確認
 - Google Chromeへの表示
